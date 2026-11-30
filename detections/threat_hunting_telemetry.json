@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-11-30T07:30:17.776Z",
+  "last_sync_utc": "2026-11-30T07:30:33.183Z",
   "rulepack_version": "2.1.0",
   "siem_platform": "Microsoft Sentinel / Azure Monitor Logs",
   "framework_alignment": "MITRE ATT&CK for Cloud (Enterprise v14.1)",
