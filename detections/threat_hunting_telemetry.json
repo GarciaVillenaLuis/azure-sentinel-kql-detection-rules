@@ -1,5 +1,5 @@
 {
-  "last_sync_utc": "2026-12-10T07:31:50.082Z",
+  "last_sync_utc": "2026-12-10T07:32:08.705Z",
   "rulepack_version": "2.1.0",
   "siem_platform": "Microsoft Sentinel / Azure Monitor Logs",
   "framework_alignment": "MITRE ATT&CK for Cloud (Enterprise v14.1)",
@@ -14,7 +14,7 @@
     ],
     "critical_severity_rules": 2,
     "high_severity_rules": 2,
-    "average_detection_latency": "3.9 minutes"
+    "average_detection_latency": "4.1 minutes"
   },
   "status": "OPERATIONAL"
 }
