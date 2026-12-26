@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Microsoft Sentinel KQL Threat Detection & Cloud Hunting Engine CLI
-Validates, tests, and simulates production Kusto Query Language (KQL) detection rules
+Validates, tests, and simulates Kusto Query Language (KQL) detection rules
 mapped against the MITRE ATT&CK Cloud Matrix for Azure AD, AWS CloudTrail, and multi-cloud telemetry.
 
 Author: Luis García Villena (Accenture Security Transformation)
@@ -230,7 +230,7 @@ def main():
         description="Microsoft Sentinel KQL Threat Detection & Cloud Hunting Engine CLI"
     )
     parser.add_argument("--list-rules", action="store_true",
-                        help="List all production detection rules with MITRE ATT&CK Cloud mappings")
+                        help="List all detection rules with MITRE ATT&CK Cloud mappings")
     parser.add_argument("--validate", "-v", help="Path to .kql file to syntax check and lint")
     parser.add_argument("--validate-all", action="store_true",
                         help="Lint and validate all .kql rules in the rules directory")
