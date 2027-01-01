@@ -4,9 +4,9 @@
 
 > Four commented detections, mapped to MITRE ATT&CK, with a local simulator to test them before deployment.
 
-A small, readable set of Microsoft Sentinel KQL detection rules — Entra ID
+A small, readable set of Microsoft Sentinel KQL detection rules: Entra ID
 brute force, RBAC privilege escalation, defense evasion and Key Vault
-exfiltration themes — each commented and mapped to MITRE ATT&CK, plus a Python
+exfiltration themes, each commented and mapped to MITRE ATT&CK, plus a Python
 linter/simulator that validates the queries and replays them against sample
 logs locally.
 
@@ -22,11 +22,11 @@ python3 sentinel_kql_engine.py --simulate SEC-AZ-001
 
 ## How it works
 
-- `rules/` / `detections/` — the KQL queries; `sentinel_kql_engine.py` —
+- `rules/` / `detections/`: the KQL queries; `sentinel_kql_engine.py`:
   validation, simulation against sample logs and reporting; tests cover the
   engine and rule metadata.
 
-## Limitations — read before relying on it
+## Limitations: read before relying on it
 
 - Four detections, **not a production rulepack**: they have not been tuned
   against a live Sentinel workspace, and false-positive behaviour will depend
@@ -34,7 +34,7 @@ python3 sentinel_kql_engine.py --simulate SEC-AZ-001
 
 ## Author
 
-**Luis García Villena** — Security Transformation Analyst at Accenture, focused on
+**Luis García Villena**, Security Transformation Analyst at Accenture, focused on
 cybersecurity GRC and transformation (ISO 27001, NIST CSF 2.0, DORA, IAM,
 third-party risk and cloud security). [LinkedIn](https://www.linkedin.com/in/luis-garcia-villena/)
 
